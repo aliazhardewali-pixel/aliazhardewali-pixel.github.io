@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Record — Ali Azhar Dewali</title>
+<meta name="description" content="Full academic record, B.Sc. Biomedical Engineering, University of Duhok — all courses, credits and grades, 2023–2026.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+  :root{
+    --cream:#fbf7ef; --cream-2:#f4eee2; --card:#ffffff;
+    --ink:#22303a; --muted:#6a7680; --line:#e7ded0;
+    --accent:#0f8a8f; --accent-dark:#0a6266; --accent-soft:#e2f2f2;
+    --amber:#e08a2b; --amber-soft:#fbeede;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --cream:#0f141b; --cream-2:#1a222e; --card:#161d27;
+      --ink:#e8eef3; --muted:#9aa8b4; --line:#2a3543;
+      --accent:#2fb3b8; --accent-dark:#8fd8db; --accent-soft:#12312f;
+      --amber:#e5a253; --amber-soft:#2c2317;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:44px 22px 80px;}
+  a{color:var(--accent-dark);}
+
+  .back{
+    display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:600;
+    color:var(--accent); text-decoration:none; margin-bottom:26px;
+  }
+  .back:hover{text-decoration:underline;}
+
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace; font-size:11.5px; font-weight:600;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:0 0 10px;
+  }
+  h1{font-size:clamp(29px,5.5vw,40px); line-height:1.12; font-weight:800; letter-spacing:-.02em; margin:0 0 12px;}
+  .lede{font-size:16.5px; color:var(--muted); margin:0; max-width:62ch;}
+
+  .scale{
+    margin:26px 0 30px; padding:16px 18px; border-radius:12px;
+    background:var(--amber-soft); border:1px solid var(--line);
+    font-size:14.5px; color:var(--ink);
+  }
+  .scale b{color:var(--accent-dark);}
+
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:34px;}
+  .stat{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-align:center;}
+  .stat .n{font-size:26px; font-weight:800; color:var(--accent); font-variant-numeric:tabular-nums; line-height:1.1;}
+  .stat .l{font-family:'JetBrains Mono', monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-top:5px;}
+  @media (max-width:620px){ .stats{grid-template-columns:repeat(2,1fr);} }
+
+  h2{
+    font-size:20px; font-weight:800; letter-spacing:-.015em; margin:34px 0 4px;
+    display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;
+  }
+  h2 .yr{font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:600; color:var(--accent); letter-spacing:.06em;}
+  .scan{
+    display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:600;
+    color:var(--accent); text-decoration:none; padding:4px 10px; border-radius:99px;
+    background:var(--accent-soft); margin-left:auto;
+  }
+  .scan:hover{background:var(--accent); color:#fff;}
+
+  .sem{font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:600; letter-spacing:.1em;
+       text-transform:uppercase; color:var(--muted); margin:18px 0 8px;}
+
+  .tw{overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--card);}
+  table{width:100%; border-collapse:collapse; font-size:14.5px; min-width:520px;}
+  th{
+    text-align:left; font-family:'JetBrains Mono', monospace; font-size:10.5px; font-weight:600;
+    letter-spacing:.08em; text-transform:uppercase; color:var(--muted);
+    padding:11px 14px; border-bottom:1px solid var(--line); white-space:nowrap;
+  }
+  td{padding:10px 14px; border-bottom:1px solid var(--line);}
+  tr:last-child td{border-bottom:0;}
+  td.code{font-family:'JetBrains Mono', monospace; font-size:12px; color:var(--muted); white-space:nowrap;}
+  td.cr{text-align:center; font-variant-numeric:tabular-nums; color:var(--muted); width:70px;}
+  td.gr{text-align:right; white-space:nowrap; width:120px;}
+  .g{
+    display:inline-block; padding:3px 10px; border-radius:99px;
+    font-size:12px; font-weight:700; letter-spacing:.01em;
+  }
+  .g.exc{background:var(--accent); color:#fff;}
+  .g.vg{background:var(--accent-soft); color:var(--accent-dark);}
+  .g.good{background:var(--cream-2); color:var(--muted);}
+  .g.med{background:var(--amber-soft); color:var(--amber);}
+
+  footer{margin-top:44px; padding-top:22px; border-top:1px solid var(--line); font-size:14px; color:var(--muted);}
+  footer a{font-weight:600;}
+  @media print{ .back,.scan{display:none;} body{background:#fff;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="./">← Back to portfolio</a>
+
+  <p class="eyebrow">University of Duhok · 2023–2026</p>
+  <h1>Academic Record</h1>
+  <p class="lede">Complete course-by-course record for the B.Sc. Biomedical Engineering double-degree programme with TH Mittelhessen, Germany. Every year links to its official scan from the university student portal.</p>
+
+  <div class="scale">
+    <b>Grading scale (University of Duhok), highest first:</b> Excellent &gt; Very Good &gt; Good &gt; Medium.<br>
+    Note for readers on the German system: this scale runs in the opposite direction to the German 1.0–5.0 scale — here <b>Excellent is the top grade</b>. No course has been retaken.
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">34</div><div class="l">Courses</div></div>
+    <div class="stat"><div class="n">14</div><div class="l">Excellent</div></div>
+    <div class="stat"><div class="n">12</div><div class="l">Very Good</div></div>
+    <div class="stat"><div class="n">0</div><div class="l">Retakes</div></div>
+  </div>
+
+  <!-- ── YEAR 3 ── -->
+  <h2>Third Year <span class="yr">2025–2026</span>
+    <a class="scan" href="transcripts/transcript-2025-2026.pdf" target="_blank" rel="noopener">Official scan ↗</a></h2>
+  <p class="sem">Fall Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B311H</td><td>Biomechanics</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B312H</td><td>Microprocessor and Microcontroller</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B313H</td><td>Digital Signal Processing</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B315H</td><td>Microbiology and Hygiene</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B323H</td><td>Medical Equipment</td><td class="cr">6</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="sem">Spring Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B314H</td><td>Mini Project</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B322H</td><td>Image Processing</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B324C</td><td>Biomechanical Multibody Systems</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B325H</td><td>Control Systems</td><td class="cr">6</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B321H</td><td>Electromagnetism and Electrical Machines</td><td class="cr">6</td><td class="gr"><span class="g med">Medium</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <!-- ── YEAR 2 ── -->
+  <h2>Second Year <span class="yr">2024–2025</span>
+    <a class="scan" href="transcripts/transcript-2024-2025.pdf" target="_blank" rel="noopener">Official scan ↗</a></h2>
+  <p class="sem">Fall Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B215H</td><td>Electronic Circuits</td><td class="cr">5</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B123H</td><td>Medical Basics</td><td class="cr">6</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B211C</td><td>Mathematics III</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B212H</td><td>Physics I</td><td class="cr">5</td><td class="gr"><span class="g good">Good</span></td></tr>
+      <tr><td class="code">EBME B213H</td><td>Statistical Analysis</td><td class="cr">4</td><td class="gr"><span class="g good">Good</span></td></tr>
+      <tr><td class="code">EBME B216H</td><td>Signals and Systems in Biomedical Engineering</td><td class="cr">5</td><td class="gr"><span class="g good">Good</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="sem">Spring Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B222H</td><td>Physics II</td><td class="cr">5</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B221H</td><td>Biology</td><td class="cr">6</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B224H</td><td>Digital Systems</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B226H</td><td>Applied Electronics</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B223C</td><td>Materials Science and Strength Theory</td><td class="cr">4</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">BE23</td><td>Electrical Circuits II</td><td class="cr">5</td><td class="gr"><span class="g good">Good</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <!-- ── YEAR 1 ── -->
+  <h2>First Year <span class="yr">2023–2024</span>
+    <a class="scan" href="transcripts/transcript-2023-2024.pdf" target="_blank" rel="noopener">Official scan ↗</a></h2>
+  <p class="sem">Fall Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B111C</td><td>Mathematics I</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B116H</td><td>Computer Skills</td><td class="cr">4</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B112C</td><td>English Language I</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B113H</td><td>Engineering Drawing</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">BE04</td><td>Electrical Circuits I</td><td class="cr">6</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B114C</td><td>Academic Debate</td><td class="cr">4</td><td class="gr"><span class="g good">Good</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="sem">Spring Semester</p>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Course</th><th class="cr">Cr.</th><th class="gr">Grade</th></tr></thead>
+    <tbody>
+      <tr><td class="code">EBME B124C</td><td>Introduction to Biomedical Engineering</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B125H</td><td>General Chemistry</td><td class="cr">6</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B126C</td><td>Kurdology</td><td class="cr">4</td><td class="gr"><span class="g exc">Excellent</span></td></tr>
+      <tr><td class="code">EBME B214H</td><td>Computer Programming</td><td class="cr">5</td><td class="gr"><span class="g vg">Very Good</span></td></tr>
+      <tr><td class="code">EBME B121C</td><td>Mathematics II</td><td class="cr">6</td><td class="gr"><span class="g good">Good</span></td></tr>
+      <tr><td class="code">EBME B122C</td><td>English Language II</td><td class="cr">5</td><td class="gr"><span class="g good">Good</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <footer>
+    Grades shown are the semester summary grades issued by the University of Duhok student portal. Official scans are linked above for each year. An officially stamped transcript is available on request — <a href="mailto:ali.azhar.dewali@gmail.com">ali.azhar.dewali@gmail.com</a>.
+  </footer>
+
+</div>
+</body>
+</html>
