@@ -527,7 +527,7 @@
       <button id="installBtn" class="btn btn-primary" style="display:none;" data-i18n="hero_cta4">📱 Install App</button>
     </div>
     <div class="stats reveal">
-      <div class="stat"><div class="num">3</div><div class="lbl" data-i18n="stat_projects">Projects</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl" data-i18n="stat_projects">Projects</div></div>
       <div class="stat"><div class="num">1</div><div class="lbl" data-i18n="stat_intern">Internship</div></div>
       <div class="stat"><div class="num">3</div><div class="lbl" data-i18n="stat_langs">Languages</div></div>
       <div class="stat"><div class="num">2027</div><div class="lbl" data-i18n="stat_grad">Graduation</div></div>
@@ -604,6 +604,18 @@
     </div>
     <div class="grid g2">
       <div class="card reveal">
+        <p class="tag" data-i18n="proj4_tag">Medical AI · Deep Learning</p>
+        <h3 data-i18n="proj4_title">Pneumonia Detection from Chest X-rays</h3>
+        <p data-i18n="proj4_body">An ensemble of five deep CNNs built in Keras sorts chest X-rays into normal and pneumonia (PneumoniaMNIST, 5,856 images). The decision threshold was tuned for screening — catch at least 95% of cases first. On 624 unseen test images: 93.8% accuracy, 98.5% sensitivity, 85.9% specificity, AUC 0.981. Team project, AI in Healthcare course, UoD (Nov 2026).</p>
+        <div class="chips"><span class="chip">CNN</span><span class="chip">Keras</span><span class="chip">Python</span><span class="chip">X-ray</span></div>
+      </div>
+      <div class="card reveal">
+        <p class="tag" data-i18n="proj5_tag">Biomedical Measurement</p>
+        <h3 data-i18n="proj5_title">Blood Pressure from Korotkoff Sounds</h3>
+        <p data-i18n="proj5_body">A program listens instead of the human ear: cuff pressure and stethoscope sounds of 17 volunteers were recorded with the Biopac Student Lab, and a MATLAB pipeline (20–200 Hz band-pass, envelope, adaptive threshold) finds each Korotkoff sound and reads the systolic and diastolic pressure. Against an automatic Beurer monitor: −2.3 ± 10.8 mmHg systolic, +0.3 ± 8.8 mmHg diastolic. I presented the signal-processing method and the results. Team project, Biomedical Measurement Techniques, UoD (Nov 2026).</p>
+        <div class="chips"><span class="chip">MATLAB</span><span class="chip">Biopac</span><span class="chip">Signal Processing</span><span class="chip">Bland–Altman</span></div>
+      </div>
+      <div class="card reveal">
         <p class="tag" data-i18n="proj2_tag">Bio-Signal Hardware</p>
         <h3 data-i18n="proj2_title">ECG Monitor Design</h3>
         <p data-i18n="proj2_body">Engineered a functional, simplified electrocardiogram (ECG) device using three bio-potential electrodes to capture and display the heart's electrical signal.</p>
@@ -629,11 +641,11 @@
     <div class="grid g4">
       <div class="card reveal">
         <h4 data-i18n="sk1_cat">Programming</h4>
-        <div class="chips"><span class="chip">C++</span><span class="chip">Python</span></div>
+        <div class="chips"><span class="chip">C++</span><span class="chip">Python</span><span class="chip">Keras</span></div>
       </div>
       <div class="card reveal">
         <h4 data-i18n="sk2_cat">Engineering Software</h4>
-        <div class="chips"><span class="chip">MATLAB</span><span class="chip">Dymola</span><span class="chip">PlatformIO</span><span class="chip">Arduino IDE</span><span class="chip">Visual Studio</span></div>
+        <div class="chips"><span class="chip">MATLAB</span><span class="chip">Dymola</span><span class="chip">PlatformIO</span><span class="chip">Arduino IDE</span><span class="chip">Visual Studio</span><span class="chip">Biopac Student Lab</span></div>
       </div>
       <div class="card reveal">
         <h4 data-i18n="sk3_cat">Hardware &amp; Embedded</h4>
@@ -811,6 +823,8 @@ const I18N = {
     chip_biopot:"Bio-potential", chip_circuit:"Circuit Design",
     proj3_tag:"Embedded Control", proj3_title:"Microcontroller Motor Control",
     proj3_body:"Designed DC motor speed-control systems on Arduino Uno, Nano, and ESP32, using push-buttons and potentiometers for variable speed regulation, with closed-loop PID control and live LCD feedback.",
+    proj4_tag:"Medical AI · Deep Learning", proj4_title:"Pneumonia Detection from Chest X-rays", proj4_body:"An ensemble of five deep CNNs built in Keras sorts chest X-rays into normal and pneumonia (PneumoniaMNIST, 5,856 images). The decision threshold was tuned for screening — catch at least 95% of cases first. On 624 unseen test images: 93.8% accuracy, 98.5% sensitivity, 85.9% specificity, AUC 0.981. Team project, AI in Healthcare course, UoD (Nov 2026).",
+    proj5_tag:"Biomedical Measurement", proj5_title:"Blood Pressure from Korotkoff Sounds", proj5_body:"A program listens instead of the human ear: cuff pressure and stethoscope sounds of 17 volunteers were recorded with the Biopac Student Lab, and a MATLAB pipeline (20–200 Hz band-pass, envelope, adaptive threshold) finds each Korotkoff sound and reads the systolic and diastolic pressure. Against an automatic Beurer monitor: −2.3 ± 10.8 mmHg systolic, +0.3 ± 8.8 mmHg diastolic. I presented the signal-processing method and the results. Team project, Biomedical Measurement Techniques, UoD (Nov 2026).",
     
     
     
@@ -870,6 +884,8 @@ const I18N = {
     chip_biopot:"جهد حيوي", chip_circuit:"تصميم الدوائر",
     proj3_tag:"تحكم مدمج", proj3_title:"التحكم بالمحرك عبر المتحكم الدقيق",
     proj3_body:"صمّمتُ أنظمة تحكم بسرعة محركات التيار المستمر على Arduino Uno و Nano و ESP32، باستخدام الأزرار والمقاومات المتغيرة لتنظيم السرعة، مع تحكم PID مغلق الحلقة وعرض حي على شاشة LCD.",
+    proj4_tag:"ذكاء اصطناعي طبي · تعلم عميق", proj4_title:"كشف الالتهاب الرئوي من صور الأشعة السينية للصدر", proj4_body:"مجموعة من خمس شبكات CNN عميقة مبنية بـ Keras تصنّف صور الأشعة السينية للصدر إلى طبيعية ومصابة بالالتهاب الرئوي (PneumoniaMNIST، ‏5,856 صورة). ضُبطت عتبة القرار لأغراض الفحص — اكتشاف 95% من الحالات على الأقل أولاً. على 624 صورة اختبار جديدة: دقة 93.8%، حساسية 98.5%، نوعية 85.9%، وAUC ‏0.981. مشروع جماعي، مادة الذكاء الاصطناعي في الرعاية الصحية، جامعة دهوك (تشرين الثاني 2026).",
+    proj5_tag:"قياسات طبية حيوية", proj5_title:"قياس ضغط الدم من أصوات كوروتكوف", proj5_body:"برنامج يستمع بدلاً من الأذن البشرية: سُجّل ضغط الكفّة وأصوات السماعة لـ 17 متطوعاً بنظام Biopac Student Lab، ثم يجد برنامج في MATLAB (مرشح 20–200 هرتز، غلاف الإشارة، عتبة متكيفة) كل صوت كوروتكوف ويقرأ الضغط الانقباضي والانبساطي. مقارنة بجهاز Beurer آلي: ‎−2.3 ± 10.8 ملم زئبق للانقباضي و‎+0.3 ± 8.8 ملم زئبق للانبساطي. قدّمتُ طريقة معالجة الإشارة والنتائج. مشروع جماعي، مادة تقنيات القياس الطبي الحيوي، جامعة دهوك (تشرين الثاني 2026).",
     
     
     
@@ -929,6 +945,8 @@ const I18N = {
     chip_biopot:"بایۆپۆتێنشیال", chip_circuit:"دیزاینا سووڕی",
     proj3_tag:"کۆنترۆلا ئێمبێدد", proj3_title:"کۆنترۆلا مۆتۆرێ ب مایکرۆکۆنترۆلەر",
     proj3_body:"سیستەمێن کۆنترۆلا لەزا مۆتۆرێن DC دیزاینکرن ل سەر Arduino Uno، Nano و ESP32، ب دووگمە و پۆتانشیۆمەتەران بۆ ڕێکخستنا لەزێ، دگەل کۆنترۆلا PID و نیشاندانا زیندی ل سەر LCD.",
+    proj4_tag:"زیرەکیا دەستکرد یا پزیشکی · فێربوونا قویل", proj4_title:"دیتنا هەوکرنا سیەکان ژ وێنەیێن تیشکا سنگی", proj4_body:"کۆمەکا پێنج تۆڕێن CNN یێن قویل ب Keras هاتینە دروستکرن، وێنەیێن تیشکا سنگی دکەنە دوو پشک: ساخلەم و هەوکرنا سیەکان (PneumoniaMNIST، 5,856 وێنە). سنوورێ بڕیارێ بۆ پشکنینێ هاتە ڕێکخستن — بەری هەمیێ دیتنا لایەنی کێم 95%ا حالەتان. ل سەر 624 وێنەیێن تاقیکرنێ یێن نوو: دروستی 93.8%، هەستیاری 98.5%، تایبەتمەندی 85.9%، AUC 0.981. پرۆژەیێ تیمی، وانا زیرەکیا دەستکرد د ساخلەمیێ دا، زانکۆیا دهۆک (چریا دووێ 2026).",
+    proj5_tag:"پیڤانا بایۆمێدیکاڵ", proj5_title:"پەستانا خوینێ ژ دەنگێن کۆرۆتکۆف", proj5_body:"پرۆگرامەک ل جهێ گوهێ مرۆڤی گوهداریێ دکەت: پەستانا کەفێ و دەنگێن ستێتۆسکۆپێ یێن 17 خوبەخشان ب Biopac Student Lab هاتنە تۆمارکرن، پاشان پرۆگرامەکێ MATLAB (فلتەرا 20–200 Hz، ئێنڤلۆپ، سنوورێ گونجای) هەر دەنگەکێ کۆرۆتکۆف دبینیت و پەستانا سیستۆلی و دیاستۆلی دخوینیت. بەراورد دگەل ئامێرەکێ Beurer یێ ئۆتۆماتیک: −2.3 ± 10.8 mmHg سیستۆلی، +0.3 ± 8.8 mmHg دیاستۆلی. من ڕێکا پرۆسێسکرنا سیگناڵێ و ئەنجام پێشکێش کرن. پرۆژەیێ تیمی، وانا تەکنیکێن پیڤانا بایۆمێدیکاڵ، زانکۆیا دهۆک (چریا دووێ 2026).",
     
     
     
@@ -988,6 +1006,8 @@ const I18N = {
     chip_biopot:"جهدی بایۆلۆجی", chip_circuit:"دیزاینی سووڕ",
     proj3_tag:"کۆنترۆڵی ئێمبێدد", proj3_title:"کۆنترۆڵی مۆتۆر بە مایکرۆکۆنترۆڵەر",
     proj3_body:"سیستەمی کۆنترۆڵی خێرایی مۆتۆری DC دیزاینکرا لەسەر Arduino Uno، Nano و ESP32، بە دوگمە و پۆتانشیۆمیتەر بۆ ڕێکخستنی خێرایی، لەگەڵ کۆنترۆڵی PIDی گرێخراو و پیشاندانی زیندووی LCD.",
+    proj4_tag:"ژیریی دەستکردی پزیشکی · فێربوونی قووڵ", proj4_title:"دۆزینەوەی هەوکردنی سییەکان لە وێنەی تیشکی سنگ", proj4_body:"کۆمەڵێک لە پێنج تۆڕی CNNی قووڵ کە بە Keras دروستکراون، وێنەی تیشکی سنگ پۆلێن دەکەن بۆ ئاسایی و هەوکردنی سییەکان (PneumoniaMNIST، 5,856 وێنە). سنووری بڕیار بۆ پشکنین ڕێکخرا — سەرەتا دۆزینەوەی لانیکەم 95%ی حاڵەتەکان. لەسەر 624 وێنەی تاقیکردنەوەی نوێ: وردی 93.8%، هەستیاری 98.5%، تایبەتمەندی 85.9%، AUC 0.981. پڕۆژەی تیمی، وانەی ژیریی دەستکرد لە تەندروستیدا، زانکۆی دهۆک (تشرینی دووەمی 2026).",
+    proj5_tag:"پێوانی بایۆمێدیکاڵ", proj5_title:"پەستانی خوێن لە دەنگەکانی کۆرۆتکۆف", proj5_body:"پرۆگرامێک لە جیاتی گوێی مرۆڤ گوێ دەگرێت: پەستانی کەف و دەنگەکانی ستێتۆسکۆپی 17 خۆبەخش بە Biopac Student Lab تۆمارکران، پاشان پرۆگرامێکی MATLAB (فلتەری 20–200 Hz، ئێنڤلۆپ، سنووری گونجاو) هەر دەنگێکی کۆرۆتکۆف دەدۆزێتەوە و پەستانی سیستۆلی و دیاستۆلی دەخوێنێتەوە. بەراورد لەگەڵ ئامێرێکی Beurerی ئۆتۆماتیک: −2.3 ± 10.8 mmHg سیستۆلی، +0.3 ± 8.8 mmHg دیاستۆلی. من ڕێگای پرۆسێسکردنی سیگناڵ و ئەنجامەکانم پێشکەش کرد. پڕۆژەی تیمی، وانەی تەکنیکەکانی پێوانی بایۆمێدیکاڵ، زانکۆی دهۆک (تشرینی دووەمی 2026).",
     
     
     
@@ -1047,6 +1067,8 @@ const I18N = {
     chip_biopot:"Biopotential", chip_circuit:"Schaltungsdesign",
     proj3_tag:"Eingebettete Steuerung", proj3_title:"Mikrocontroller-Motorsteuerung",
     proj3_body:"Entwurf von DC-Motordrehzahlregelungen auf Arduino Uno, Nano und ESP32, mit Tastern und Potentiometern zur variablen Drehzahlregelung, geschlossener PID-Regelung und Live-LCD-Anzeige.",
+    proj4_tag:"Medizinische KI · Deep Learning", proj4_title:"Pneumonie-Erkennung auf Thorax-Röntgenbildern", proj4_body:"Ein Ensemble aus fünf tiefen CNNs (Keras) unterscheidet normale Thorax-Röntgenbilder von Pneumonie (PneumoniaMNIST, 5.856 Bilder). Die Entscheidungsschwelle wurde für das Screening gewählt — zuerst mindestens 95 % der Fälle erkennen. Auf 624 unbekannten Testbildern: 93,8 % Genauigkeit, 98,5 % Sensitivität, 85,9 % Spezifität, AUC 0,981. Teamprojekt im Kurs AI in Healthcare, UoD (Nov. 2026).",
+    proj5_tag:"Biomedizinische Messtechnik", proj5_title:"Blutdruck aus Korotkoff-Geräuschen", proj5_body:"Ein Programm hört statt des menschlichen Ohrs: Manschettendruck und Stethoskopsignal von 17 Probanden wurden mit dem Biopac Student Lab aufgezeichnet; eine MATLAB-Auswertung (Bandpass 20–200 Hz, Hüllkurve, adaptive Schwelle) findet jedes Korotkoff-Geräusch und liest den systolischen und diastolischen Druck ab. Im Vergleich zu einem automatischen Beurer-Gerät: −2,3 ± 10,8 mmHg systolisch, +0,3 ± 8,8 mmHg diastolisch. Ich habe die Signalverarbeitung und die Ergebnisse präsentiert. Teamprojekt im Kurs Biomedizinische Messtechnik, UoD (Nov. 2026).",
     
     
     
@@ -1297,17 +1319,29 @@ toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smoot
           sor:"ئامانجەکانی عەلی:\n• تەواوکردنی مەشقی شەش مانگ لە ئەڵمانیا لە نیسانی 2027ەوە\n• دەرچوون لە بەرنامەی بڕوانامەی دووانە لە 2027\n• فێربوونی ئەڵمانی و سۆرانی\n• کارێک لەو شوێنەی پزیشکی و ئامێر پێکەوە دەگەن — بەتایبەت ڕووکاری مێشک-کۆمپیوتەر",
           de:"Alis Ziele:\n• Sechsmonatiges Praktikum in Deutschland ab April 2027\n• Abschluss des Doppelabschluss-Programms UoD × THM 2027\n• Deutsch und Sorani lernen\n• Eine Karriere dort, wo Medizin auf Maschinen trifft — besonders Gehirn-Computer-Schnittstellen" } },
     { id:'projects', w:2, k:['project','built','build','portfolio','made','create','مشاريع','مشروع','پرۆژە','پڕۆژە','projekte','projekt'],
-      a:{ en:"Ali's main projects:\n• EEG-Controlled Levitation — control a floating ball with your focus (his flagship brain-computer interface)\n• ECG heart-signal monitor\n• Microcontroller DC motor control with PID\nAsk me about any of them!",
-          ar:"أهم مشاريع علي:\n• التحليق بالتحكم الدماغي EEG — التحكم بكرة طافية عبر التركيز (مشروعه الرائد)\n• جهاز مراقبة إشارة القلب ECG\n• تحكم بمحركات DC مع PID\nاسألني عن أي منها!",
-          bad:"پرۆژەیێن سەرەکی یێن عەلی:\n• فڕینا ب EEG — کۆنترۆلا تۆپەکێ ب سەرنجدانێ (پرۆژەیێ سەرەکی)\n• ئامێرا ECG یا دلی\n• کۆنترۆلا مۆتۆرێن DC دگەل PID\nدەربارەی هەر ئێکێ بپرسە!",
-          sor:"پڕۆژە سەرەکییەکانی عەلی:\n• فڕین بە EEG — کۆنترۆڵی تۆپێک بە سەرنجدان (پڕۆژە دیارەکەی)\n• ئامێری ECGی دڵ\n• کۆنترۆڵی مۆتۆری DC لەگەڵ PID\nدەربارەی هەر یەکێک بپرسە!",
-          de:"Alis wichtigste Projekte:\n• EEG-gesteuerte Levitation — ein schwebender Ball, gesteuert durch Konzentration (sein Aushängeschild)\n• EKG-Herzsignal-Monitor\n• DC-Motorsteuerung mit PID\nFrag mich zu jedem davon!" } },
+      a:{ en:"Ali's main projects:\n• EEG-Controlled Levitation — control a floating ball with your focus (his flagship brain-computer interface)\n• Pneumonia detection from chest X-rays with deep CNNs (AI in Healthcare, 2026)\n• Blood pressure from Korotkoff sounds with MATLAB signal processing (2026)\n• ECG heart-signal monitor\n• Microcontroller DC motor control with PID\nAsk me about any of them!",
+          ar:"أهم مشاريع علي:\n• التحليق بالتحكم الدماغي EEG — التحكم بكرة طافية عبر التركيز (مشروعه الرائد)\n• كشف الالتهاب الرئوي من صور الأشعة بشبكات CNN (2026)\n• قياس ضغط الدم من أصوات كوروتكوف بـ MATLAB (2026)\n• جهاز مراقبة إشارة القلب ECG\n• تحكم بمحركات DC مع PID\nاسألني عن أي منها!",
+          bad:"پرۆژەیێن سەرەکی یێن عەلی:\n• فڕینا ب EEG — کۆنترۆلا تۆپەکێ ب سەرنجدانێ (پرۆژەیێ سەرەکی)\n• دیتنا هەوکرنا سیەکان ژ وێنەیێن تیشکێ ب CNN (2026)\n• پەستانا خوینێ ژ دەنگێن کۆرۆتکۆف ب MATLAB (2026)\n• ئامێرا ECG یا دلی\n• کۆنترۆلا مۆتۆرێن DC دگەل PID\nدەربارەی هەر ئێکێ بپرسە!",
+          sor:"پڕۆژە سەرەکییەکانی عەلی:\n• فڕین بە EEG — کۆنترۆڵی تۆپێک بە سەرنجدان (پڕۆژە دیارەکەی)\n• دۆزینەوەی هەوکردنی سییەکان لە وێنەی تیشک بە CNN (2026)\n• پەستانی خوێن لە دەنگەکانی کۆرۆتکۆف بە MATLAB (2026)\n• ئامێری ECGی دڵ\n• کۆنترۆڵی مۆتۆری DC لەگەڵ PID\nدەربارەی هەر یەکێک بپرسە!",
+          de:"Alis wichtigste Projekte:\n• EEG-gesteuerte Levitation — ein schwebender Ball, gesteuert durch Konzentration (sein Aushängeschild)\n• Pneumonie-Erkennung auf Röntgenbildern mit CNNs (2026)\n• Blutdruck aus Korotkoff-Geräuschen mit MATLAB (2026)\n• EKG-Herzsignal-Monitor\n• DC-Motorsteuerung mit PID\nFrag mich zu jedem davon!" } },
     { id:'eeg', w:3, k:['eeg','medico','exhibition','erbil','brain','bci','levitation','neurosky','focus','mind','دماغ','مێشک','عقل','gehirn'],
       a:{ en:"The EEG project is Ali's flagship: a NeuroSky headset reads brainwaves, a Python engine measures focus in real time, and an ESP32-controlled fan makes a ping-pong ball float — the harder you focus, the higher it goes. He presented it at the 13th Engineering Design Day at UoD and exhibited it at MEDICO 2026 in Erbil as a MedStars Innovator.",
           ar:"مشروع EEG هو الرائد لدى علي: سماعة NeuroSky تقرأ موجات الدماغ، محرك بايثون يقيس التركيز لحظياً، ومروحة يتحكم بها ESP32 تجعل كرة تطفو — كلما زاد تركيزك ارتفعت أكثر. عرضه في يوم التصميم الهندسي 13 بجامعة دهوك وفي معرض MEDICO 2026 في أربيل.",
           bad:"پرۆژەیا EEG یا سەرەکی یە: هێدسێتا NeuroSky پێلێن مێشکی دخوینیت، پایتۆن سەرنجدانێ ب دەمێ ڕاست دپیڤیت، و پەنکەیەکا ب ESP32 تۆپەکێ بلند دکەت — چەند سەرنج پتر، تۆپ بلندتر. ل ڕۆژا دیزاینا 13 ل زانکۆیا دهۆک و ل پێشانگەها MEDICO 2026 ل هەولێرێ هاتە نیشاندان.",
           sor:"پڕۆژەی EEG دیارترینیانە: هێدسێتی NeuroSky شەپۆلی مێشک دەخوێنێتەوە، پایتۆن سەرنج بە کاتی ڕاست دەپێوێت، و پەنکەیەک بە ESP32 تۆپێک بەرز دەکاتەوە — چەند سەرنج زیاتر، تۆپ بەرزتر. لە ڕۆژی دیزاینی ١٣ لە زانکۆی دهۆک و لە پێشانگای MEDICO 2026 لە هەولێر پیشان درا.",
           de:"Das EEG-Projekt ist Alis Aushängeschild: ein NeuroSky-Headset liest Hirnwellen, eine Python-Engine misst die Konzentration in Echtzeit, und ein ESP32-gesteuerter Ventilator lässt einen Ball schweben — je stärker der Fokus, desto höher der Ball. Vorgestellt am 13. Engineering Design Day der UoD und ausgestellt auf der MEDICO 2026 in Erbil." } },
+    { id:'pneumonia', w:3, k:['pneumonia','x-ray','xray','chest','cnn','deep learning','machine learning','neural','keras','lung','رئوي','الأشعة','سیەکان','سییەکان','pneumonie','röntgen'],
+      a:{ en:"Ali's AI project: with Ayman Raad and Mansour Azad he built an ensemble of five deep CNNs (Keras) that sorts chest X-rays into normal and pneumonia (PneumoniaMNIST). Tuned for screening, it reached 93.8% accuracy and 98.5% sensitivity on 624 unseen test images (AUC 0.981). Course: AI in Healthcare, UoD, November 2026.",
+          ar:"مشروع علي في الذكاء الاصطناعي: مع أيمن رعد ومنصور آزاد بنى مجموعة من خمس شبكات CNN عميقة (Keras) تصنّف صور الأشعة السينية للصدر إلى طبيعية ومصابة بالالتهاب الرئوي (PneumoniaMNIST). بعد ضبطها للفحص بلغت دقة 93.8% وحساسية 98.5% على 624 صورة اختبار جديدة (AUC ‏0.981). المادة: الذكاء الاصطناعي في الرعاية الصحية، جامعة دهوك، تشرين الثاني 2026.",
+          bad:"پرۆژەیێ عەلی یێ زیرەکیا دەستکرد: دگەل ئەیمەن ڕەعد و مەنسوور ئازاد، کۆمەکا پێنج تۆڕێن CNN یێن قویل (Keras) دروستکر کو وێنەیێن تیشکا سنگی دکەنە ساخلەم و هەوکرنا سیەکان (PneumoniaMNIST). ل سەر 624 وێنەیێن نوو گەهشتە دروستیا 93.8% و هەستیاریا 98.5% (AUC 0.981). وانە: زیرەکیا دەستکرد د ساخلەمیێ دا، زانکۆیا دهۆک، چریا دووێ 2026.",
+          sor:"پڕۆژەی ژیریی دەستکردی عەلی: لەگەڵ ئەیمەن ڕەعد و مەنسوور ئازاد، کۆمەڵێک لە پێنج تۆڕی CNNی قووڵی (Keras) دروستکرد کە وێنەی تیشکی سنگ پۆلێن دەکات بۆ ئاسایی و هەوکردنی سییەکان (PneumoniaMNIST). لەسەر 624 وێنەی نوێ گەیشتە وردیی 93.8% و هەستیاریی 98.5% (AUC 0.981). وانە: ژیریی دەستکرد لە تەندروستیدا، زانکۆی دهۆک، تشرینی دووەمی 2026.",
+          de:"Alis KI-Projekt: Mit Ayman Raad und Mansour Azad baute er ein Ensemble aus fünf tiefen CNNs (Keras), das Thorax-Röntgenbilder in normal und Pneumonie einteilt (PneumoniaMNIST). Auf das Screening abgestimmt erreichte es auf 624 unbekannten Testbildern 93,8 % Genauigkeit und 98,5 % Sensitivität (AUC 0,981). Kurs: AI in Healthcare, UoD, November 2026." } },
+    { id:'bp', w:3, k:['blood pressure','pressure','korotkoff','biopac','stethoscope','cuff','sphygmo','ضغط','پەستان','blutdruck'],
+      a:{ en:"Ali's blood-pressure project: with Mansour Azad and Sidra Haitham he measured blood pressure from Korotkoff sounds. Cuff pressure and stethoscope signals of 17 volunteers were recorded with the Biopac Student Lab, and a MATLAB program found each sound and read the systolic and diastolic pressure. Against an automatic Beurer monitor the mean difference was −2.3 ± 10.8 mmHg (systolic) and +0.3 ± 8.8 mmHg (diastolic). Ali presented the signal-processing method and the results. Course: Biomedical Measurement Techniques, UoD, November 2026.",
+          ar:"مشروع علي لضغط الدم: مع منصور آزاد وسدرة هيثم قاس ضغط الدم من أصوات كوروتكوف. سُجّل ضغط الكفّة وإشارة السماعة لـ 17 متطوعاً بنظام Biopac Student Lab، ووجد برنامج MATLAB كل صوت وقرأ الضغط الانقباضي والانبساطي. مقارنة بجهاز Beurer آلي كان متوسط الفرق ‎−2.3 ± 10.8 ملم زئبق (انقباضي) و‎+0.3 ± 8.8 ملم زئبق (انبساطي). قدّم علي طريقة معالجة الإشارة والنتائج. المادة: تقنيات القياس الطبي الحيوي، جامعة دهوك، تشرين الثاني 2026.",
+          bad:"پرۆژەیێ عەلی یێ پەستانا خوینێ: دگەل مەنسوور ئازاد و سدرە هەیسەم پەستانا خوینێ ژ دەنگێن کۆرۆتکۆف پیڤا. پەستانا کەفێ و سیگناڵا ستێتۆسکۆپێ یا 17 خوبەخشان ب Biopac Student Lab هاتنە تۆمارکرن، و پرۆگرامەکێ MATLAB هەر دەنگەک دیت و پەستانا سیستۆلی و دیاستۆلی خواند. بەراورد دگەل ئامێرێ Beurer: −2.3 ± 10.8 mmHg (سیستۆلی) و +0.3 ± 8.8 mmHg (دیاستۆلی). عەلی ڕێکا پرۆسێسکرنا سیگناڵێ و ئەنجام پێشکێش کرن. وانە: تەکنیکێن پیڤانا بایۆمێدیکاڵ، زانکۆیا دهۆک، چریا دووێ 2026.",
+          sor:"پڕۆژەی پەستانی خوێنی عەلی: لەگەڵ مەنسوور ئازاد و سدرە هەیسەم پەستانی خوێنیان لە دەنگەکانی کۆرۆتکۆف پێوا. پەستانی کەف و سیگناڵی ستێتۆسکۆپی 17 خۆبەخش بە Biopac Student Lab تۆمارکران، و پرۆگرامێکی MATLAB هەر دەنگێکی دۆزییەوە و پەستانی سیستۆلی و دیاستۆلی خوێندەوە. بەراورد لەگەڵ ئامێری Beurer: −2.3 ± 10.8 mmHg (سیستۆلی) و +0.3 ± 8.8 mmHg (دیاستۆلی). عەلی ڕێگای پرۆسێسکردنی سیگناڵ و ئەنجامەکانی پێشکەش کرد. وانە: تەکنیکەکانی پێوانی بایۆمێدیکاڵ، زانکۆی دهۆک، تشرینی دووەمی 2026.",
+          de:"Alis Blutdruck-Projekt: Mit Mansour Azad und Sidra Haitham bestimmte er den Blutdruck aus Korotkoff-Geräuschen. Manschettendruck und Stethoskopsignal von 17 Probanden wurden mit dem Biopac Student Lab aufgezeichnet; ein MATLAB-Programm fand jedes Geräusch und las den systolischen und diastolischen Druck ab. Im Vergleich zu einem automatischen Beurer-Gerät: −2,3 ± 10,8 mmHg systolisch, +0,3 ± 8,8 mmHg diastolisch. Ali präsentierte die Signalverarbeitung und die Ergebnisse. Kurs: Biomedizinische Messtechnik, UoD, November 2026." } },
     { id:'ecg', w:3, k:['ecg','heart','cardiac','قلب','دل','herz','دڵ'],
       a:{ en:"Ali designed a working simplified ECG device using three bio-potential electrodes to capture and display the heart's electrical signal.",
           ar:"صمم علي جهاز تخطيط قلب ECG مبسطاً وعاملاً باستخدام ثلاثة أقطاب لالتقاط وعرض الإشارة الكهربائية للقلب.",
@@ -1315,11 +1349,11 @@ toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smoot
           sor:"عەلی ئامێرێکی ECGی سادە و کارای دروستکرد بە سێ ئێلێکترۆد بۆ وەرگرتن و پیشاندانی سیگناڵی کارەبایی دڵ.",
           de:"Ali hat ein funktionsfähiges vereinfachtes EKG mit drei Biopotential-Elektroden entworfen, das das elektrische Herzsignal erfasst und anzeigt." } },
     { id:'skills', w:2, k:['skill','program','coding','code','software','matlab','python','c++','cpp','arduino','esp32','tool','tech','hardware','مهارات','مهارة','برمجة','توانا','لێهاتووی','fähigkeiten','kenntnisse'],
-      a:{ en:"Ali's technical skills:\n• Programming: C++, Python\n• Engineering software: MATLAB, Dymola, PlatformIO, Arduino IDE, Visual Studio\n• Data & productivity: Power BI, MS Office\n• Hardware: ESP32, Arduino, circuit design",
-          ar:"مهارات علي التقنية:\n• البرمجة: C++، Python\n• برمجيات هندسية: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio\n• بيانات وإنتاجية: Power BI، MS Office\n• عتاد: ESP32، Arduino، تصميم الدوائر",
-          bad:"توانایێن عەلی:\n• بەرنامەسازی: C++، Python\n• سۆفتوێر: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio\n• داتا: Power BI، MS Office\n• هاردوێر: ESP32، Arduino، دیزاینا سووڕی",
-          sor:"تواناکانی عەلی:\n• پرۆگرامسازی: C++، Python\n• سۆفتوێر: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio\n• داتا: Power BI، MS Office\n• هاردوێر: ESP32، Arduino، دیزاینی سووڕ",
-          de:"Alis technische Fähigkeiten:\n• Programmierung: C++, Python\n• Software: MATLAB, Dymola, PlatformIO, Arduino IDE, Visual Studio\n• Daten: Power BI, MS Office\n• Hardware: ESP32, Arduino, Schaltungsdesign" } },
+      a:{ en:"Ali's technical skills:\n• Programming: C++, Python, Keras\n• Engineering software: MATLAB, Dymola, PlatformIO, Arduino IDE, Visual Studio, Biopac Student Lab\n• Data & productivity: Power BI, MS Office\n• Hardware: ESP32, Arduino, circuit design",
+          ar:"مهارات علي التقنية:\n• البرمجة: C++، Python، Keras\n• برمجيات هندسية: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio, Biopac Student Lab\n• بيانات وإنتاجية: Power BI، MS Office\n• عتاد: ESP32، Arduino، تصميم الدوائر",
+          bad:"توانایێن عەلی:\n• بەرنامەسازی: C++، Python، Keras\n• سۆفتوێر: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio, Biopac Student Lab\n• داتا: Power BI، MS Office\n• هاردوێر: ESP32، Arduino، دیزاینا سووڕی",
+          sor:"تواناکانی عەلی:\n• پرۆگرامسازی: C++، Python، Keras\n• سۆفتوێر: MATLAB، Dymola، PlatformIO، Arduino IDE، Visual Studio, Biopac Student Lab\n• داتا: Power BI، MS Office\n• هاردوێر: ESP32، Arduino، دیزاینی سووڕ",
+          de:"Alis technische Fähigkeiten:\n• Programmierung: C++, Python, Keras\n• Software: MATLAB, Dymola, PlatformIO, Arduino IDE, Visual Studio, Biopac Student Lab\n• Daten: Power BI, MS Office\n• Hardware: ESP32, Arduino, Schaltungsdesign" } },
     { id:'langs', w:2, k:['language','toefl','ielts','speak','kurdish','arabic','english','badini','لغات','لغة','يتكلم','زمان','sprachen','sprache'],
       a:{ en:"Ali speaks Kurdish (Badini — native), Arabic and English fluently. His whole degree is taught in English, and he scored 90/120 on the TOEFL iBT (CEFR B2, December 2026).",
           ar:"يتحدث علي الكردية (البادينية — لغته الأم) والعربية والإنجليزية بطلاقة. دراسته كاملة بالإنجليزية، وحصل على 90/120 في اختبار TOEFL iBT (المستوى B2، كانون الأول 2026).",
